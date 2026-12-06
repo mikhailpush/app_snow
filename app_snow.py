@@ -760,7 +760,7 @@ with st.sidebar:
 
     with st.expander("🔑 Панель учителя (аналитика и управление)"):
         admin_pwd = st.text_input("Пароль учителя:", type="password", placeholder="Введите пароль...")
-        expected_pwd = st.secrets.get("ADMIN_PASSWORD", "tomsk19")
+        expected_pwd = st.secrets.get("ADMIN_PASSWORD")
         if admin_pwd == expected_pwd:
             st.success("Доступ открыт")
 
