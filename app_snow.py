@@ -192,7 +192,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 SECRET_WORD = list("ХРОНОСФЕРА")
-GRADE_LETTERS = ["А", "Б", "В", "А/З"]
+GRADE_LETTERS = ["А", "Б", "В", "А/З", "Гости вне конкурса"]
 TOP_CLASS_COUNT = 10
 MAX_STATION_SEC = 180
 SECRET_SALT = st.secrets.get("SECRET_SALT", "tomsk_school19_ny_chrono_2027")
